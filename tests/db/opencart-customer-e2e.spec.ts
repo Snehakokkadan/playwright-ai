@@ -23,7 +23,7 @@ if (!ADMIN_USERNAME || !ADMIN_PASSWORD) {
   throw new Error('ADMIN_USERNAME and ADMIN_PASSWORD must be configured in .env');
 }
 
-test('E2E - Validate registered customer in Admin and MySQL @master @regression @db @e2edb', async ({
+test('E2E - Validate registered customer in Admin and MySQL @master @regression @db', async ({
   homePage,
   registerPage,
   accountSuccessPage,
